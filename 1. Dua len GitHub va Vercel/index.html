@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Góc Học Tập Tương Tác - 62 trò chơi</title>
+<meta name="description" content="62 trò chơi ôn tập tương tác của Trường Tiểu học - THCS Phan Bội Châu.">
+<meta name="theme-color" content="#272282">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<aside id="side">
+  <div class="brand"><img class="logo" alt="Logo Trường Tiểu học - THCS Phan Bội Châu"><div><b>Góc Học Tập</b><em>Tương Tác</em><small>TH - THCS Phan Bội Châu</small></div></div>
+  <p class="mot">“Dạy tốt – Học tốt”</p>
+  <button class="btn all" id="all">＋ Chuỗi 62 trò chơi</button>
+  <nav>
+    <button data-v="home"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>Trang chủ</button>
+    <button data-v="bank"><svg viewBox="0 0 24 24"><path d="M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.600 5-2 9-2V4c-4 0-7 .4-9 2zm0 0v14"/></svg>Ngân hàng câu hỏi</button>
+    <button data-v="board"><svg viewBox="0 0 24 24"><path d="M8 20h8M12 16v4M7 4h10v6a5 5 0 0 1-10 0zM7 6H4c0 3 1 5 3.500 5M17 6h3c0 3-1 5-3.500 5"/></svg>Bảng thi đua</button>
+    <button data-v="admin" id="nav-ad" hidden><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.500 8 8 9 4.500-1 8-4 8-9V6zM9 12l2 2 4-4"/></svg>Quản trị</button>
+    <button data-v="help"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.300-1 .8-1 1.700M12 17h.01"/></svg>Hướng dẫn</button>
+  </nav>
+  <div class="cls"><b>👥 Thi đua của lớp</b><p id="s-info"></p><button class="lnk" data-v="board">Xem bảng thi đua →</button></div>
+  <p class="sig">Sóc Xanh đồng hành cùng thầy cô và các em 🐿️</p>
+</aside>
+<div id="scrim"></div>
+<div id="page">
+  <header id="top"><button id="menu" class="ic" aria-label="Mở menu">☰</button><b id="title"></b><span class="live" id="b-n"></span><button class="btn org sm" data-v="board" data-a="to">🚀 <span>Thi đua theo tổ</span></button><button class="btn pri sm" data-v="bank">🎓 <span>Giáo viên</span></button><button class="btn sec sm" id="b-acc" data-v="acc">👤 <i>Đăng nhập</i></button></header>
+  <main id="main"></main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/data2.js"></script>
+<script src="js/core.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/play.js"></script>
+<script src="js/g-target.js"></script>
+<script src="js/g-reward.js"></script>
+<script src="js/g-journey.js"></script>
+<script src="js/g-team.js"></script>
+<script src="js/g-class.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
